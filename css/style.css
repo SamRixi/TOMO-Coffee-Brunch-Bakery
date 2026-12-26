@@ -75,3 +75,34 @@ dialog::backdrop{background:#2a1b12c0}
 .vbar button{padding:8px 16px;border-radius:30px;background:var(--card);font-weight:600}
 @media(min-width:760px){body{padding-bottom:0}.links{display:flex}.bar{display:none}.gal{grid-template-columns:repeat(4,1fr)}#items{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+/* Réservation en popup */
+#rdlg{background:var(--card)}
+#rdlg form{padding:0;background:none}
+
+/* Nouveau design */
+:root{--bg:#f5efe6;--ink:#331e10;--accent:#a0622d}
+.top{background:#fdfbf7ee;border-bottom:1px solid var(--line)}
+.links a:hover{color:var(--accent)}
+.hero{display:grid;gap:44px;align-items:center;max-width:1160px;padding:40px 24px;text-align:start}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.2rem);line-height:1.08}
+.hero h1 em{display:block;color:var(--accent)}
+.hero .lead{font-size:1.1rem;margin:18px 0 26px}
+.hero .cta{justify-content:flex-start}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:30px;padding-top:20px;border-top:1px solid #331e1026;font-weight:600;font-size:.9rem}
+html[dir=rtl] .hero h1,html[dir=rtl] .hero .lead{text-align:right}
+.h-pic{position:relative;width:100%;max-width:500px;margin:auto}
+.h-pic::before{content:"";position:absolute;inset:0;background:var(--ink);border-radius:58% 42% 52% 48%/44% 56% 44% 56%;transform:translate(-16px,18px)}
+.h-pic img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:38% 62% 34% 66%/46% 32% 68% 54%}
+.g-title{text-align:center;margin-top:36px}
+.visit{max-width:1160px}
+.v-grid{display:grid;gap:16px;text-align:start}
+.v-card{padding:28px;border-radius:24px;background:var(--card)}
+.v-card h3{margin-top:14px}.v-card h3:first-child{margin-top:0}
+.v-card .socials{justify-content:flex-start;margin:10px 0 18px}
+.v-grid iframe{height:100%;min-height:340px;margin:0;border-radius:24px}
+footer{background:var(--ink);color:var(--bg);border:0}
+footer>img{filter:brightness(0) invert(1)}
+footer>img.flogo{filter:none;height:120px}
+footer .btn.full,footer .socials a{background:var(--bg);color:var(--ink)}
+@media(min-width:860px){.hero{grid-template-columns:1.1fr 1fr;padding-block:64px}.v-grid{grid-template-columns:360px 1fr}}

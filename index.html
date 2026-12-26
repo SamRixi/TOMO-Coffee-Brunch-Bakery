@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TOMO · Coffee, Brunch &amp; Bakery</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=El+Messiri:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=El+Messiri:wght@400;600&display=swap">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <meta name="description" content="Hydra, Alger. Ouvert sam–jeu 8h–21h, ven 15h–21h. Tél. 0555 01 83 56. Carte et réservation en ligne.">
@@ -20,17 +20,52 @@
 <link rel="icon" href="images/icon.png">
 <link rel="apple-touch-icon" href="images/icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CafeOrCoffeeShop", "name": "TOMO Coffee Brunch & Bakery", "url": "https://tomo-coffee-brunch-bakery.vercel.app/", "image": "https://tomo-coffee-brunch-bakery.vercel.app/images/share.jpg", "telephone": "+213555018356", "address": {"@type": "PostalAddress", "streetAddress": "18 Rue de Savoie", "addressLocality": "Hydra, Alger", "postalCode": "16000", "addressCountry": "DZ"}, "openingHours": ["Sa-Th 08:00-21:00", "Fr 15:00-21:00"], "hasMenu": "https://tomo-coffee-brunch-bakery.vercel.app/menu.html", "sameAs": ["https://www.instagram.com/tomo_coffee_brunch_bakery/", "https://www.tiktok.com/@tomo.coffee.brunch"]}</script>
+<style>
+.hero h1 em{display:block;font-size:inherit;font-style:italic;font-weight:400;white-space:normal}
+#now{display:inline-flex;align-items:center;gap:14px;margin-top:24px;padding-block:10px;padding-inline:10px 28px;border:1px solid #331e101f;border-radius:60px;background:var(--card)}
+#now>i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:20px}
+#now b{display:flex;align-items:center;gap:8px;font:600 1.05rem/1.3 Literata,Georgia,serif}
+#now b::before{content:"";width:9px;height:9px;border-radius:50%;background:#b23b22}
+#now.on b::before{background:#2e8b4f}
+.about{display:grid;gap:32px;align-items:center;max-width:1160px;margin:20px auto 0;padding:24px;scroll-margin-top:66px}
+.about img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px}
+.about p{margin-bottom:22px;font-size:1.1rem;color:var(--soft)}
+.find{display:grid;gap:20px;max-width:1110px;margin:auto;color:var(--bg);text-align:start}
+.find-info,.map-card{border-radius:28px;background:var(--ink);box-shadow:0 18px 36px #331e1026}
+.map-card{padding:14px}
+.find-info{padding:32px}
+.row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid #f5efe626}
+.row:first-child{padding-top:0}
+.row>i{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:14px;background:#f5efe61a}
+.row>div{flex:1}
+.row h3{font-size:.95rem;opacity:.75}
+.day{display:flex;justify-content:space-between;gap:12px;margin-inline:-10px;padding:3px 10px;border-radius:10px}
+.day.today{background:#f5efe61f}
+.acts{display:flex;gap:10px;margin-top:22px}
+.find .btn{border-color:var(--bg)}
+.find .btn.go{background:var(--bg);color:var(--ink)}
+.find .socials{justify-content:flex-start}
+.find .socials a{background:#f5efe61a}
+.find iframe{width:100%;height:100%;min-height:340px;margin:0;border-radius:18px}
+@media(min-width:860px){.about{grid-template-columns:1fr 1fr;gap:56px}.find{grid-template-columns:440px 1fr}}
+</style>
 </head>
 <body>
 <header class="top"><a class="brand" href="index.html"><img src="images/mark-dark.svg" alt="TOMO"></a>
-<nav class="links"><a href="index.html" data-t="home"></a><a href="menu.html" data-t="menu"></a><a href="reservation.html" data-t="book"></a><button data-open data-t="mine"></button></nav>
+<nav class="links"><a href="index.html" data-t="home"></a><a href="#about" data-i="about"></a><a href="menu.html" data-t="menu"></a><a href="reservation.html" data-t="book"></a><button data-open data-t="mine"></button></nav>
 <div class="langs"><button data-l="0">FR</button><button data-l="1">EN</button><button data-l="2">عربي</button></div></header>
 <section class="hero" id="home">
-<h1 dir="ltr">Coffee and friends,<br>the perfect blend</h1><p data-t="place"></p>
-<img class="facade" src="images/facade.jpg" alt="La façade de TOMO">
+<div>
+<h1 dir="ltr">Coffee and friends, <em>the perfect blend.</em></h1>
+<p class="lead" dir="ltr">Coffee, brunch &amp; bakery</p>
 <div class="cta"><a class="btn full" href="menu.html" data-t="discover"></a><a class="btn" href="reservation.html" data-t="book"></a></div>
-<p class="socials"></p>
+<div class="facts" dir="ltr"><span>Hot &amp; iced coffee</span><span>Matcha bar</span><span>Sweet &amp; savoury brunch</span></div>
+<div id="now" role="status"></div>
+</div>
+<div class="h-pic"><img src="images/hero-logo.jpg" alt="TOMO, le logo lumineux et la salle"></div>
 </section>
+<section class="about" id="about"><img src="images/salle-4.jpg" alt="TOMO, le comptoir" loading="lazy"><div><h2 data-i="about"></h2><p data-i="story"></p><a class="btn full" href="menu.html" data-t="discover"></a></div></section>
+<h2 class="g-title" data-t="spot"></h2>
 <style>
 .slider{position:relative;direction:ltr;max-width:1080px;margin:40px auto 0;padding:0 18px}
 .track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
@@ -56,16 +91,17 @@ document.querySelector('.slider').addEventListener('click', function (e) {
 </script>
 <main>
 <section class="wrap" id="infos">
-  <div class="cols">
-    <div><h3 data-t="infos"></h3><p>18 Rue de Savoie<br>Hydra 16000, Alger</p></div>
-    <div><h3 data-t="hrs"></h3><p class="pre" data-t="hours"></p></div>
-    <div><h3 data-t="contact"></h3><p><a href="tel:+213555018356" dir="ltr">+213 555 01 83 56</a></p><p class="socials"></p></div>
-  </div>
-  <iframe title="Plan d’accès" loading="lazy" src="https://www.google.com/maps?q=36.7472143,3.0390481&z=17&output=embed"></iframe>
-  <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=TOMO+Coffee&query_place_id=ChIJs3LUphuzjxIR5l-EncfCYg8" data-t="route"></a>
+<h2 data-i="visit"></h2>
+<div class="find"><div class="find-info">
+<div class="row"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><div><h3 data-t="infos"></h3><p>18 Rue de Savoie, Hydra 16000, Alger</p></div></div>
+<div class="row"><i class="fa-regular fa-clock" aria-hidden="true"></i><div><h3 data-t="hrs"></h3><p class="day" data-day="w"><span data-i="week"></span><b dir="ltr">08:00 – 21:00</b></p><p class="day" data-day="f"><span data-i="fri"></span><b dir="ltr">15:00 – 21:00</b></p></div></div>
+<div class="row"><i class="fa-solid fa-phone" aria-hidden="true"></i><div><h3 data-t="contact"></h3><p><a href="tel:+213555018356" dir="ltr">+213 555 01 83 56</a></p></div></div>
+<div class="acts"><a class="btn go" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=TOMO+Coffee&query_place_id=ChIJs3LUphuzjxIR5l-EncfCYg8" data-t="route"></a><a class="btn" href="tel:+213555018356" data-t="call"></a></div>
+<p class="socials"></p></div>
+<div class="map-card"><iframe title="Plan d’accès" loading="lazy" src="https://www.google.com/maps?q=36.7472143,3.0390481&z=17&output=embed"></iframe></div></div>
 </section>
 </main>
-<footer><img src="images/mark-dark.svg" alt="TOMO"><p>18 Rue de Savoie, Hydra, Alger</p><a class="btn full" href="tel:+213555018356" data-t="call"></a><p class="socials"></p></footer>
+<footer><img class="flogo" src="images/logo-cream.png" alt="TOMO Coffee Brunch Bakery"><p>18 Rue de Savoie, Hydra, Alger</p><a class="btn full" href="tel:+213555018356" data-t="call"></a><p class="socials"></p></footer>
 <nav class="bar">
   <a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span data-t="home"></span></a>
   <a href="menu.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h4"/></svg><span data-t="menu"></span></a>
@@ -91,5 +127,25 @@ document.addEventListener('click', function (e) {
 });
 </script>
 <script src="js/script.js"></script>
+<script>
+(function(){
+var W={about:['À propos','About us','من نحن'],visit:['Nous trouver','Find us','أين تجدنا'],week:['Samedi à jeudi','Saturday to Thursday','السبت إلى الخميس'],fri:['Vendredi','Friday','الجمعة'],
+story:['TOMO est une adresse café, brunch et bakery à Hydra. On y vient pour un café chaud ou glacé, un matcha, un brunch sucré ou salé, et un bon moment entre amis.','TOMO is a coffee, brunch and bakery spot in Hydra. Come for a hot or iced coffee, a matcha, a sweet or savoury brunch, and a good time with friends.','TOMO مكان للقهوة والبرانش والمخبوزات في حيدرة. تعالوا لقهوة ساخنة أو مثلجة، أو ماتشا، أو برانش حلو أو مالح، ووقت ممتع مع الأصدقاء.']};
+function paint(){
+  document.querySelectorAll('[data-i]').forEach(function(e){e.textContent=W[e.dataset.i][L]});
+  var p={};
+  new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Algiers',weekday:'short',hour:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+  var fri=p.weekday==='Fri',h=+p.hour,from=fri?15:8,open=h>=from&&h<21,next=h<from?from:(p.weekday==='Thu'?15:8);
+  var el=document.getElementById('now');
+  el.className=open?'on':'';
+  var title=open?['Ouvert maintenant','Open now','مفتوح الآن']:['Fermé maintenant','Closed now','مغلق الآن'];
+  var sub=open?['Jusqu’à 21h','Until 9pm','حتى 21:00']:['Ouvre à '+next+'h','Opens at '+(next===8?'8am':'3pm'),'يفتح '+next+':00'];
+  el.innerHTML='<i class="fa-regular fa-clock" aria-hidden="true"></i><span><b>'+title[L]+'</b><small>'+sub[L]+'</small></span>';
+  document.querySelector('[data-day="w"]').classList.toggle('today',!fri);
+  document.querySelector('[data-day="f"]').classList.toggle('today',fri);
+}
+paint();setInterval(paint,60000);document.addEventListener('click',paint);
+})();
+</script>
 </body>
 </html>
