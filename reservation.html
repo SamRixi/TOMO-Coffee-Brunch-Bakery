@@ -24,7 +24,7 @@
 <body>
 <header class="top"><a class="brand" href="index.html"><img src="images/mark-dark.svg" alt="TOMO"></a>
 <nav class="links"><a href="index.html" data-t="home"></a><a href="menu.html" data-t="menu"></a><a href="reservation.html" data-t="book"></a><button data-open data-t="mine"></button></nav>
-<button class="h3d" data-3d>3D</button><div class="langs"><button data-l="0">FR</button><button data-l="1">EN</button><button data-l="2">عربي</button></div></header>
+<div class="langs"><button data-l="0">FR</button><button data-l="1">EN</button><button data-l="2">عربي</button></div></header>
 <main>
 <section class="wrap"><h2 data-t="book"></h2><form id="resa"><label><span data-t="name"></span><input name="n" autocomplete="name" required></label><label><span data-t="date"></span><input type="date" name="d" required></label><label><span data-t="time"></span><input type="time" name="t" required></label><label><span data-t="people"></span><input type="number" name="p" min="1" max="20" value="2" required></label><p class="pre" data-t="hours"></p><p id="err" role="alert"></p><button class="btn" data-t="send"></button><p data-t="wa"></p></form></section>
 </main>
@@ -41,7 +41,5 @@
   <button class="btn" data-x data-t="back"></button>
 </dialog>
 <script src="js/script.js"></script>
-<dialog id="v3"><canvas aria-label="Visite 360°"></canvas><div class="vbar"><button data-p="0">Salle 1</button><button data-p="1">Salle 2</button><button data-vx aria-label="Fermer">✕</button></div></dialog>
-<script src="js/viewer.js"></script>
 </body>
 </html>

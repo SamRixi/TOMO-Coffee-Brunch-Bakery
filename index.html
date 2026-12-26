@@ -24,14 +24,36 @@
 <body>
 <header class="top"><a class="brand" href="index.html"><img src="images/mark-dark.svg" alt="TOMO"></a>
 <nav class="links"><a href="index.html" data-t="home"></a><a href="menu.html" data-t="menu"></a><a href="reservation.html" data-t="book"></a><button data-open data-t="mine"></button></nav>
-<button class="h3d" data-3d>3D</button><div class="langs"><button data-l="0">FR</button><button data-l="1">EN</button><button data-l="2">عربي</button></div></header>
+<div class="langs"><button data-l="0">FR</button><button data-l="1">EN</button><button data-l="2">عربي</button></div></header>
 <section class="hero" id="home">
 <h1 dir="ltr">Coffee and friends,<br>the perfect blend</h1><p data-t="place"></p>
 <img class="facade" src="images/facade.jpg" alt="La façade de TOMO">
-<div class="cta"><a class="btn full" href="menu.html" data-t="menu"></a><a class="btn" href="reservation.html" data-t="book"></a><button class="btn acc" data-3d data-t="v3d"></button></div>
+<div class="cta"><a class="btn full" href="menu.html" data-t="discover"></a><a class="btn" href="reservation.html" data-t="book"></a></div>
 <p class="socials"></p>
 </section>
-<div class="gal"><img src="images/salle-1.jpg" alt="TOMO, les niches lumineuses" loading="lazy"><img src="images/salle-2.jpg" alt="TOMO, la banquette" loading="lazy"><img src="images/salle-3.jpg" alt="TOMO, l’entrée" loading="lazy"><img src="images/salle-4.jpg" alt="TOMO, le comptoir" loading="lazy"></div>
+<style>
+.slider{position:relative;direction:ltr;max-width:1080px;margin:40px auto 0;padding:0 18px}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:none;height:360px;width:auto;max-width:none;aspect-ratio:4/5;object-fit:cover;border-radius:18px;scroll-snap-align:start}
+.track img.wide{aspect-ratio:4/3}
+.track img:last-child{scroll-snap-align:end}
+.slider .arrow{position:absolute;top:calc(50% - 23px);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--card);box-shadow:0 4px 14px #2a1b1240}
+.arrow.prev{left:28px}.arrow.next{right:28px}
+.arrow svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:759px){.track img{height:240px}}
+</style>
+<div class="slider"><div class="track"><img class="" src="images/salle-1.jpg" alt="TOMO, les niches lumineuses"><img class="" src="images/salle-2.jpg" alt="TOMO, la banquette"><img class="" src="images/salle-3.jpg" alt="TOMO, l’entrée"><img class="" src="images/salle-4.jpg" alt="TOMO, le comptoir"><img class="" src="images/salle-5.jpg" alt="TOMO, une table avec crêpe et boissons"><img class="wide" src="images/salle-6.jpg" alt="TOMO, les lettres lumineuses"><img class="wide" src="images/salle-7.jpg" alt="TOMO, crêpe, granola et avocado toast"><img class="" src="images/salle-8.jpg" alt="TOMO, un café latte et un croissant"></div><button type="button" class="arrow prev" data-go="-1" aria-label="Photos précédentes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="arrow next" data-go="1" aria-label="Photos suivantes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<script>
+document.querySelector('.slider').addEventListener('click', function (e) {
+  var b = e.target.closest('[data-go]'); if (!b) return;
+  var t = this.querySelector('.track'), max = t.scrollWidth - t.clientWidth, dir = +b.dataset.go;
+  var x = t.scrollLeft + dir * t.clientWidth * 0.75;
+  if (dir > 0 && t.scrollLeft >= max - 2) x = 0;
+  if (dir < 0 && t.scrollLeft <= 2) x = max;
+  t.scrollTo({ left: x, behavior: 'smooth' });
+});
+</script>
 <main>
 <section class="wrap" id="infos">
   <div class="cols">
@@ -55,8 +77,19 @@
   <h2 data-t="mine"></h2><p data-t="show"></p><ul id="sel"></ul><p id="total"></p>
   <button class="btn" data-x data-t="back"></button>
 </dialog>
+<style>#rdlg{width:min(92vw,440px);max-height:90dvh;overflow:auto}</style>
+<dialog id="rdlg">
+  <button type="button" class="x" data-rx aria-label="Fermer">✕</button>
+  <h2 data-t="book"></h2>
+  <form id="resa"><label><span data-t="name"></span><input name="n" autocomplete="name" required></label><label><span data-t="date"></span><input type="date" name="d" required></label><label><span data-t="time"></span><input type="time" name="t" required></label><label><span data-t="people"></span><input type="number" name="p" min="1" max="20" value="2" required></label><p class="pre" data-t="hours"></p><p id="err" role="alert"></p><button class="btn" data-t="send"></button><p data-t="wa"></p></form>
+</dialog>
+<script>
+document.addEventListener('click', function (e) {
+  var box = document.getElementById('rdlg');
+  if (e.target.closest('a[href="reservation.html"]')) { e.preventDefault(); box.showModal(); }
+  if (e.target.closest('[data-rx]')) box.close();
+});
+</script>
 <script src="js/script.js"></script>
-<dialog id="v3"><canvas aria-label="Visite 360°"></canvas><div class="vbar"><button data-p="0">Salle 1</button><button data-p="1">Salle 2</button><button data-vx aria-label="Fermer">✕</button></div></dialog>
-<script src="js/viewer.js"></script>
 </body>
 </html>

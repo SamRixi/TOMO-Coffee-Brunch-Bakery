@@ -24,9 +24,13 @@
 <body>
 <header class="top"><a class="brand" href="index.html"><img src="images/mark-dark.svg" alt="TOMO"></a>
 <nav class="links"><a href="index.html" data-t="home"></a><a href="menu.html" data-t="menu"></a><a href="reservation.html" data-t="book"></a><button data-open data-t="mine"></button></nav>
-<button class="h3d" data-3d>3D</button><div class="langs"><button data-l="0">FR</button><button data-l="1">EN</button><button data-l="2">عربي</button></div></header>
+<div class="langs"><button data-l="0">FR</button><button data-l="1">EN</button><button data-l="2">عربي</button></div></header>
 <main>
-<section class="wrap" id="menu"><h2 data-t="menu"></h2><div class="tabs" id="tabs"></div><h3 id="ct"></h3><ul id="items"></ul></section>
+<section class="wrap" id="menu"><h2 data-t="menu"></h2><style>
+#search{display:block;width:100%;max-width:480px;margin:6px auto 16px;padding:14px 20px 14px 48px;border:2px solid var(--accent);border-radius:40px;box-shadow:0 6px 18px #2a1b1224;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a5330' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-4-4'/%3E%3C/svg%3E") 18px center/18px no-repeat}
+html[dir=rtl] #search{padding:14px 48px 14px 20px;background-position:right 18px center}
+</style>
+<input id="search" type="search" autocomplete="off" placeholder="Qu’est-ce que tu veux commander ?"><div class="tabs" id="tabs"></div><h3 id="ct"></h3><ul id="items"></ul></section>
 </main>
 <footer><img src="images/mark-dark.svg" alt="TOMO"><p>18 Rue de Savoie, Hydra, Alger</p><a class="btn full" href="tel:+213555018356" data-t="call"></a><p class="socials"></p></footer>
 <nav class="bar">
@@ -40,8 +44,19 @@
   <h2 data-t="mine"></h2><p data-t="show"></p><ul id="sel"></ul><p id="total"></p>
   <button class="btn" data-x data-t="back"></button>
 </dialog>
+<style>#rdlg{width:min(92vw,440px);max-height:90dvh;overflow:auto}</style>
+<dialog id="rdlg">
+  <button type="button" class="x" data-rx aria-label="Fermer">✕</button>
+  <h2 data-t="book"></h2>
+  <form id="resa"><label><span data-t="name"></span><input name="n" autocomplete="name" required></label><label><span data-t="date"></span><input type="date" name="d" required></label><label><span data-t="time"></span><input type="time" name="t" required></label><label><span data-t="people"></span><input type="number" name="p" min="1" max="20" value="2" required></label><p class="pre" data-t="hours"></p><p id="err" role="alert"></p><button class="btn" data-t="send"></button><p data-t="wa"></p></form>
+</dialog>
+<script>
+document.addEventListener('click', function (e) {
+  var box = document.getElementById('rdlg');
+  if (e.target.closest('a[href="reservation.html"]')) { e.preventDefault(); box.showModal(); }
+  if (e.target.closest('[data-rx]')) box.close();
+});
+</script>
 <script src="js/script.js"></script>
-<dialog id="v3"><canvas aria-label="Visite 360°"></canvas><div class="vbar"><button data-p="0">Salle 1</button><button data-p="1">Salle 2</button><button data-vx aria-label="Fermer">✕</button></div></dialog>
-<script src="js/viewer.js"></script>
 </body>
 </html>
