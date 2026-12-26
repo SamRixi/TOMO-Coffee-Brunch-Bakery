@@ -22,13 +22,13 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CafeOrCoffeeShop", "name": "TOMO Coffee Brunch & Bakery", "url": "https://tomo-coffee-brunch-bakery.vercel.app/", "image": "https://tomo-coffee-brunch-bakery.vercel.app/images/share.jpg", "telephone": "+213555018356", "address": {"@type": "PostalAddress", "streetAddress": "18 Rue de Savoie", "addressLocality": "Hydra, Alger", "postalCode": "16000", "addressCountry": "DZ"}, "openingHours": ["Sa-Th 08:00-21:00", "Fr 15:00-21:00"], "hasMenu": "https://tomo-coffee-brunch-bakery.vercel.app/menu.html", "sameAs": ["https://www.instagram.com/tomo_coffee_brunch_bakery/", "https://www.tiktok.com/@tomo.coffee.brunch"]}</script>
 </head>
 <body>
-<header class="top"><a class="brand" href="index.html"><img src="images/mark.svg" alt="TOMO"></a>
+<header class="top"><a class="brand" href="index.html"><img src="images/mark-dark.svg" alt="TOMO"></a>
 <nav class="links"><a href="index.html" data-t="home"></a><a href="menu.html" data-t="menu"></a><a href="reservation.html" data-t="book"></a><button data-open data-t="mine"></button></nav>
-<div class="langs"><button data-l="0">FR</button><button data-l="1">EN</button><button data-l="2">عربي</button></div></header>
+<button class="h3d" data-3d>3D</button><div class="langs"><button data-l="0">FR</button><button data-l="1">EN</button><button data-l="2">عربي</button></div></header>
 <main>
-<section class="wrap" id="menu"><h2 data-t="menu"></h2><div class="tabs" id="tabs"></div><ul id="items"></ul></section>
+<section class="wrap" id="menu"><h2 data-t="menu"></h2><div class="tabs" id="tabs"></div><h3 id="ct"></h3><ul id="items"></ul></section>
 </main>
-<footer><img src="images/logo.png" alt="TOMO"><p>18 Rue de Savoie, Hydra, Alger</p><a class="btn full" href="tel:+213555018356" data-t="call"></a><p class="socials"></p></footer>
+<footer><img src="images/mark-dark.svg" alt="TOMO"><p>18 Rue de Savoie, Hydra, Alger</p><a class="btn full" href="tel:+213555018356" data-t="call"></a><p class="socials"></p></footer>
 <nav class="bar">
   <a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span data-t="home"></span></a>
   <a href="menu.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h4"/></svg><span data-t="menu"></span></a>
@@ -41,5 +41,7 @@
   <button class="btn" data-x data-t="back"></button>
 </dialog>
 <script src="js/script.js"></script>
+<dialog id="v3"><canvas aria-label="Visite 360°"></canvas><div class="vbar"><button data-p="0">Salle 1</button><button data-p="1">Salle 2</button><button data-vx aria-label="Fermer">✕</button></div></dialog>
+<script src="js/viewer.js"></script>
 </body>
 </html>

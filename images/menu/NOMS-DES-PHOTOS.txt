@@ -1,0 +1,83 @@
+Nommez chaque photo comme ci-dessous et mettez-la dans ce dossier (format .jpg, horizontal 4:3).
+
+Espresso  ->  espresso.jpg
+Espresso lungo  ->  espresso-lungo.jpg
+Double espresso  ->  double-espresso.jpg
+Café capsule  ->  cafe-capsule.jpg
+Americano  ->  americano.jpg
+Cappuccino  ->  cappuccino.jpg
+Cortado  ->  cortado.jpg
+Mochaccino  ->  mochaccino.jpg
+Tomo latte  ->  tomo-latte.jpg
+Tomo pistachio latte  ->  tomo-pistachio-latte.jpg
+Vanilla & cream latte  ->  vanilla-cream-latte.jpg
+Caramel & cream latte  ->  caramel-cream-latte.jpg
+Tiramisu latte  ->  tiramisu-latte.jpg
+Tomo coconut latte  ->  tomo-coconut-latte.jpg
+Spanish latte  ->  spanish-latte.jpg
+Tomo Bueno latte  ->  tomo-bueno-latte.jpg
+Peanut butter latte  ->  peanut-butter-latte.jpg
+Biscoff latte  ->  biscoff-latte.jpg
+Chocolat chaud  ->  chocolat-chaud.jpg
+Thé infusion  ->  the-infusion.jpg
+Hot milk  ->  hot-milk.jpg
+Iced Americano  ->  iced-americano.jpg
+Iced chocolate viennois  ->  iced-chocolate-viennois.jpg
+Iced Tomo latte  ->  iced-tomo-latte.jpg
+Iced pistachio latte  ->  iced-pistachio-latte.jpg
+Iced vanilla & cream latte  ->  iced-vanilla-cream-latte.jpg
+Iced caramel & cream latte  ->  iced-caramel-cream-latte.jpg
+Iced tiramisu latte  ->  iced-tiramisu-latte.jpg
+Iced coconut latte  ->  iced-coconut-latte.jpg
+Iced Spanish latte  ->  iced-spanish-latte.jpg
+Iced Tomo Bueno latte  ->  iced-tomo-bueno-latte.jpg
+Iced peanut butter latte  ->  iced-peanut-butter-latte.jpg
+Iced Biscoff latte  ->  iced-biscoff-latte.jpg
+Cold brew coffee  ->  cold-brew-coffee.jpg
+Mont Blanc coffee  ->  mont-blanc-coffee.jpg
+Cold milk  ->  cold-milk.jpg
+Matcha latte  ->  matcha-latte.jpg
+Cloud matcha latte  ->  cloud-matcha-latte.jpg
+Strawberry matcha latte  ->  strawberry-matcha-latte.jpg
+Coconut matcha latte  ->  coconut-matcha-latte.jpg
+Mango matcha latte  ->  mango-matcha-latte.jpg
+Sunrise matcha  ->  sunrise-matcha.jpg
+Salted honey matcha latte  ->  salted-honey-matcha-latte.jpg
+Mojito classique  ->  mojito-classique.jpg
+Mojito fraise  ->  mojito-fraise.jpg
+Sunrise  ->  sunrise.jpg
+Pink lemonade  ->  pink-lemonade.jpg
+Watermelon lemonade  ->  watermelon-lemonade.jpg
+Yuzu passion lemonade  ->  yuzu-passion-lemonade.jpg
+Tropical lemonade  ->  tropical-lemonade.jpg
+Iced tea pêche  ->  iced-tea-peche.jpg
+Berry iced tea  ->  berry-iced-tea.jpg
+Lattea pêche  ->  lattea-peche.jpg
+Lattea berry  ->  lattea-berry.jpg
+Jus d’orange  ->  jus-d-orange.jpg
+Jus de fruits de saison  ->  jus-de-fruits-de-saison.jpg
+Eau pétillante  ->  eau-petillante.jpg
+Eau  ->  eau.jpg
+Milkshake banane  ->  milkshake-banane.jpg
+Milkshake fraise  ->  milkshake-fraise.jpg
+Milkshake chocolat  ->  milkshake-chocolat.jpg
+Milkshake Oreo  ->  milkshake-oreo.jpg
+Milkshake cheesecake fraise  ->  milkshake-cheesecake-fraise.jpg
+Healthy milkshake  ->  healthy-milkshake.jpg
+Apple pie brioche  ->  apple-pie-brioche.jpg
+Tiramisu brioche  ->  tiramisu-brioche.jpg
+Pavlova fruits rouges  ->  pavlova-fruits-rouges.jpg
+Strawberry lemon pancake  ->  strawberry-lemon-pancake.jpg
+Crumble aux pommes  ->  crumble-aux-pommes.jpg
+Crêpe chocolat  ->  crepe-chocolat.jpg
+Crêpe apple pie  ->  crepe-apple-pie.jpg
+Avocado toast  ->  avocado-toast.jpg
+Burrata Caprese  ->  burrata-caprese.jpg
+Burrata sweet  ->  burrata-sweet.jpg
+Benedict brioche  ->  benedict-brioche.jpg
+Croissant brunch  ->  croissant-brunch.jpg
+Potato fritter  ->  potato-fritter.jpg
+Mix bruschettas  ->  mix-bruschettas.jpg
+Banana chocolate porridge  ->  banana-chocolate-porridge.jpg
+Granola bowl  ->  granola-bowl.jpg
+Coconut chia pudding  ->  coconut-chia-pudding.jpg
