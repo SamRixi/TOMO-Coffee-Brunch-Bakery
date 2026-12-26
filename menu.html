@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Menu · TOMO</title>
+<meta name="description" content="Café, brunch et bakery à Hydra, Alger. Carte, horaires, contact et adresse.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=El+Messiri:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html">TOMO</a>
+<nav class="links"><a href="index.html" data-t="home"></a><a href="menu.html" data-t="menu"></a><a href="reservation.html" data-t="book"></a><button data-open data-t="mine"></button></nav>
+<div class="langs"><button data-l="0">FR</button><button data-l="1">EN</button><button data-l="2">عربي</button></div></header>
+<main>
+<section class="wrap" id="menu"><h2 data-t="menu"></h2><div class="tabs" id="tabs"></div><ul id="items"></ul></section>
+</main>
+<footer><img src="images/logo.png" alt="TOMO"><p>18 Rue de Savoie, Hydra, Alger</p><a class="btn full" href="tel:+213555018356" data-t="call"></a><p class="socials"></p></footer>
+<nav class="bar">
+  <a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span data-t="home"></span></a>
+  <a href="menu.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h4"/></svg><span data-t="menu"></span></a>
+  <button id="open"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7zM9 8a3 3 0 016 0"/></svg><span data-t="mine"></span><b id="n">0</b></button>
+  <a href="reservation.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></svg><span data-t="book"></span></a>
+</nav>
+<dialog id="dlg">
+  <button class="x" data-x aria-label="Fermer">✕</button>
+  <h2 data-t="mine"></h2><p data-t="show"></p><ul id="sel"></ul><p id="total"></p>
+  <button class="btn" data-x data-t="back"></button>
+</dialog>
+<script src="js/script.js"></script>
+</body>
+</html>
