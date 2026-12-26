@@ -65,3 +65,10 @@ dialog>p{margin-bottom:14px;text-align:center}
 .x{float:right;font-size:1.3rem}
 @media(min-width:760px){.links{display:flex}.bar{display:none}body{padding-bottom:0}#items{min-height:280px;align-content:start}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+/* Logo et réseaux sociaux */
+.brand img{display:block;height:40px;width:auto}
+.socials a{display:grid;place-items:center;width:44px;height:44px;border:1px solid currentColor;border-radius:50%;font-size:20px;text-decoration:none}
+.socials a:hover{background:var(--wood);color:var(--cream)}
+.hero .socials{margin-top:22px}
+.hero{height:auto;max-height:none;min-height:min(720px,calc(100svh - 64px))}

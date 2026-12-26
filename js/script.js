@@ -1,5 +1,5 @@
 // Collez ici les liens de vos réseaux (vide = masqué)
-const SOCIAL={Instagram:"https://www.instagram.com/tomo_coffee_brunch/",TikTok:"",Facebook:""};
+const SOCIAL={Instagram:"https://www.instagram.com/tomo_coffee_brunch_bakery/",TikTok:"https://www.tiktok.com/@tomo.coffee.brunch",Facebook:""};
 const T={hrs:["Horaires","Opening hours","أوقات العمل"],book:["Réservation","Reservation","الحجز"],name:["Nom","Name","الاسم"],date:["Date","Date","التاريخ"],time:["Heure","Time","الساعة"],people:["Nombre de personnes","Guests","عدد الأشخاص"],send:["Réserver par WhatsApp","Book on WhatsApp","احجز عبر واتساب"],closed:["Nous sommes fermés à cette heure.","We are closed at that time.","نحن مغلقون في هذا الوقت."],wa:["La réservation est confirmée après notre réponse.","Your booking is confirmed once we reply.","يتأكد الحجز بعد ردنا."],call:["Appeler","Call","اتصل"],contact:["Contact","Contact","التواصل"],place:["Hydra, Alger","Hydra, Algiers","حيدرة، الجزائر"],menu:["La carte","Menu","القائمة"],infos:["Adresse","Address","العنوان"],home:["Accueil","Home","الرئيسية"],mine:["Ma sélection","My list","اختياري"],spot:["Le lieu","The space","المكان"],route:["Itinéraire","Directions","الاتجاهات"],show:["Montrez cette liste au serveur.","Show this list to your server.","أرِ هذه القائمة للنادل."],back:["Fermer","Close","إغلاق"],total:["Total indicatif","Estimated total","المجموع التقريبي"],
 hours:["Samedi à jeudi : 8h à 21h\nVendredi : 15h à 21h","Saturday to Thursday: 8am to 9pm\nFriday: 3pm to 9pm","السبت إلى الخميس: 8:00 – 21:00\nالجمعة: 15:00 – 21:00"]};
 const C=[["Café","Coffee","القهوة"],["Matcha, glacés et jus","Matcha, iced & juices","ماتشا ومثلجات وعصائر"],["Bakery","Bakery","المخبوزات"]];
@@ -42,7 +42,7 @@ if(d.l)L=+d.l;if(d.c)cat=+d.c;if(d.a)S[d.a]=(S[d.a]||0)+1;if(d.d&&!--S[d.d])dele
 if(b.id=='open'||'open' in d)$('dlg').showModal();if('x' in d)$('dlg').close();
 try{localStorage.setItem('sel',JSON.stringify(S));localStorage.setItem('lang',L)}catch(x){}draw()});
 draw();
-document.querySelectorAll('.socials').forEach(p=>p.innerHTML=Object.entries(SOCIAL).filter(x=>x[1]).map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join(' '));
+document.querySelectorAll('.socials').forEach(p=>p.innerHTML=Object.entries(SOCIAL).filter(x=>x[1]).map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${n}"><i class="fa-brands fa-${n.toLowerCase()}" aria-hidden="true"></i></a>`).join(' '));
 
 // Réservation : ouvre WhatsApp avec le message prêt
 const WHATSAPP="213555018356";
