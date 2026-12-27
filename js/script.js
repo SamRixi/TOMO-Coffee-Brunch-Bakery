@@ -200,6 +200,22 @@ const slug=n=>n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').re
 function row(i,q){const p=M[i][2],[n,d]=tx(i),price=`<em dir="ltr">${p.replace('/',' / ')} ${L==2?'دج':'DA'}</em>`,add=`<button class="add" data-a="${i}" aria-label="+ ${n}">+</button>`;
 if(q)return `<li><span dir="auto">${n}</span>${price}<button class="add" data-d="${i}" aria-label="−">−</button><b>${q}</b>${add}</li>`;
 return `<li class="card"><div class="pic"><img src="images/menu/${slug(M[i][1])}.jpg" alt="${n}" loading="lazy" onerror="this.remove()"></div><span dir="auto">${n}${d?`<small>${d}</small>`:''}</span><div class="foot">${price}${add}</div></li>`}
+// 3D et réalité augmentée : le bouton apparaît si models/nom-de-l-article.glb existe
+const TEST3D=location.search.includes('test3d');
+const model=i=>TEST3D&&M[i][1]=='Crêpe chocolat'?'models/test.glb':`models/${slug(M[i][1])}.glb`;
+function add3d(){document.querySelectorAll('#items .card').forEach(li=>{if(li.querySelector('.see3d'))return;const i=li.querySelector('[data-a]').dataset.a;
+li.querySelector('.pic').insertAdjacentHTML('beforeend',`<button class="see3d" data-m="${i}">${['Voir en 3D','View in 3D','عرض ثلاثي الأبعاد'][L]}</button>`)})}
+async function open3d(i){let box=$('d3');
+if(!box){document.body.insertAdjacentHTML('beforeend','<dialog id="d3"><button type="button" class="x" aria-label="Fermer">✕</button><h3></h3><div></div></dialog>');
+box=$('d3');box.querySelector('.x').onclick=()=>box.close();
+const s=document.createElement('script');s.type='module';s.src='https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js';document.head.appendChild(s)}
+const [n]=tx(i);box.querySelector('h3').textContent=n;
+const view=box.querySelector('div');view.innerHTML='';box.showModal();
+const ok=await fetch(model(i),{method:'HEAD'}).then(r=>r.ok).catch(()=>false);
+view.innerHTML=!ok?`<p style="padding:48px 0;text-align:center">${['Le modèle 3D de ce plat arrive bientôt.','The 3D model of this item is coming soon.','المجسم ثلاثي الأبعاد لهذا الصنف قريباً.'][L]}</p>`:`<model-viewer src="${model(i)}" alt="${n}" camera-controls auto-rotate shadow-intensity="1" ar ar-modes="scene-viewer webxr quick-look"><button slot="ar-button" class="btn full arb">${['Voir sur ma table','See it on my table','شاهده على طاولتي'][L]}</button></model-viewer>`}
+document.head.insertAdjacentHTML('beforeend',`<style>.see3d{position:absolute;inset-inline-start:8px;bottom:8px;padding:6px 12px;border-radius:20px;background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:600}
+#d3{padding:18px;width:min(560px,calc(100% - 24px))}#d3 .x{float:inline-end}#d3 model-viewer{width:100%;height:min(60vh,440px);margin-top:10px;border-radius:18px;background:var(--card)}
+#d3 .arb{position:absolute;bottom:14px;left:50%;translate:-50% 0;white-space:nowrap}</style>`);
 function draw(){
 document.documentElement.lang=['fr','en','ar'][L];document.documentElement.dir=L==2?'rtl':'ltr';
 document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[e.dataset.t][L]);
@@ -208,7 +224,7 @@ if($('tabs'))$('tabs').innerHTML=C.map((c,i)=>`<button data-c="${i}" class="${i=
 if($('items')){
 const w=norm(find.trim()),key=cat+'-'+L+'-'+w,hit=M.map((m,i)=>(w?norm([m[1],m[3],...(TR[m[1]]||[]).flat(),...C[m[0]]].join(' ')).includes(w):m[0]==cat)?i:-1).filter(i=>i>=0);
 $('ct').textContent=w?(hit.length?'':T.none[L]):C[cat][L];
-if($('items').dataset.k!=key)$('items').dataset.k=key,$('items').innerHTML=hit.map(i=>row(i)).join('')}
+if($('items').dataset.k!=key)$('items').dataset.k=key,$('items').innerHTML=hit.map(i=>row(i)).join(''),add3d()}
 if($('search'))$('search').placeholder=$('search').ariaLabel=T.search[L];
 const k=Object.keys(S).filter(i=>M[i]);$('sel').innerHTML=k.map(i=>row(+i,S[i])).join('');
 const count=k.reduce((a,i)=>a+S[i],0);$('n').textContent=count;
@@ -224,7 +240,7 @@ $('n').animate(kf,400);
 document.querySelectorAll('.links [data-open]').forEach(b=>b.animate(kf,{duration:400,pseudoElement:'::after'}))}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
 if(d.l)L=+d.l;if(d.c){cat=+d.c;find='';if($('search'))$('search').value=''}if(d.a){S[d.a]=(S[d.a]||0)+1;plusOne(b)}if(d.d&&!--S[d.d])delete S[d.d];
-if(b.id=='open'||'open' in d)$('dlg').showModal();if('x' in d)$('dlg').close();
+if(d.m)open3d(+d.m);if(b.id=='open'||'open' in d)$('dlg').showModal();if('x' in d)$('dlg').close();
 try{localStorage.setItem('sel3',JSON.stringify(S));localStorage.setItem('lang',L)}catch(x){}draw();if(d.a)bump()});
 draw();
 if($('search'))$('search').addEventListener('input',e=>{find=e.target.value;draw()});
