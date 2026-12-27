@@ -30,7 +30,7 @@ html[lang=ar] .hero h1 em{font-style:normal}
 #now b::before{content:"";width:9px;height:9px;border-radius:50%;background:#b23b22}
 #now.on b::before{background:#2e8b4f}
 .about{display:grid;gap:32px;align-items:center;max-width:1160px;margin:20px auto 0;padding:24px;scroll-margin-top:66px}
-.about img{width:100%;max-width:460px;margin:auto;aspect-ratio:4/5;object-fit:cover;border-radius:28px}
+.about img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px}
 .about p{margin-bottom:22px;font-size:1.1rem;color:var(--soft)}
 .find{display:grid;gap:20px;max-width:1110px;margin:auto;color:var(--bg);text-align:start}
 .find-info,.map-card{border-radius:28px;background:var(--ink);box-shadow:0 18px 36px #331e1026}
@@ -71,7 +71,7 @@ p.socials a[aria-label=TikTok]{background:#000}
 </div>
 <div class="h-pic"><img src="images/hero-logo.jpg" alt="TOMO, le logo lumineux et la salle"></div>
 </section>
-<section class="about" id="about"><img src="images/about.jpg" alt="TOMO, la devanture" loading="lazy"><div><h2 data-i="about"></h2><p data-i="story"></p><a class="btn full" href="menu.html" data-t="discover"></a></div></section>
+<section class="about" id="about"><img src="images/salle-4.jpg" alt="TOMO, le comptoir" loading="lazy"><div><h2 data-i="about"></h2><p data-i="story"></p><a class="btn full" href="menu.html" data-t="discover"></a></div></section>
 <h2 class="g-title" data-t="spot"></h2>
 <style>
 .slider{position:relative;direction:ltr;max-width:1080px;margin:40px auto 0;padding:0 18px}
@@ -85,7 +85,7 @@ p.socials a[aria-label=TikTok]{background:#000}
 .arrow svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:759px){.track img{height:240px}}
 </style>
-<div class="slider"><div class="track"><img class="" src="images/salle-1.jpg" alt="TOMO, les niches lumineuses"><img class="" src="images/salle-2.jpg" alt="TOMO, la banquette"><img class="" src="images/salle-5.jpg" alt="TOMO, une table avec crêpe et boissons"><img class="wide" src="images/salle-6.jpg" alt="TOMO, les lettres lumineuses"><img class="wide" src="images/salle-7.jpg" alt="TOMO, crêpe, granola et avocado toast"><img class="" src="images/salle-8.jpg" alt="TOMO, un café latte et un croissant"></div><button type="button" class="arrow prev" data-go="-1" aria-label="Photos précédentes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="arrow next" data-go="1" aria-label="Photos suivantes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="slider"><div class="track"><img class="" src="images/salle-1.jpg" alt="TOMO, les niches lumineuses"><img class="" src="images/salle-2.jpg" alt="TOMO, la banquette"><img class="" src="images/salle-3.jpg" alt="TOMO, l’entrée"><img class="" src="images/salle-4.jpg" alt="TOMO, le comptoir"><img class="" src="images/salle-5.jpg" alt="TOMO, une table avec crêpe et boissons"><img class="wide" src="images/salle-6.jpg" alt="TOMO, les lettres lumineuses"><img class="wide" src="images/salle-7.jpg" alt="TOMO, crêpe, granola et avocado toast"><img class="" src="images/salle-8.jpg" alt="TOMO, un café latte et un croissant"></div><button type="button" class="arrow prev" data-go="-1" aria-label="Photos précédentes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="arrow next" data-go="1" aria-label="Photos suivantes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <script>
 document.querySelector('.slider').addEventListener('click', function (e) {
   var b = e.target.closest('[data-go]'); if (!b) return;
@@ -157,5 +157,6 @@ function paint(){
 paint();setInterval(paint,60000);document.addEventListener('click',paint);
 })();
 </script>
+<script src="js/app.js"></script>
 </body>
 </html>
