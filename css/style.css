@@ -135,3 +135,20 @@ footer .btn.full,footer .socials a{background:var(--bg);color:var(--ink)}
 
 /* Numéro sans soulignement */
 .find p a{text-decoration:none}
+
+/* Réservation sur téléphone */
+#rdlg{padding:0;border-radius:28px;background:var(--card)}
+#rdlg h2{margin:0;padding-block:18px;padding-inline:22px 70px;background:var(--ink);color:var(--bg);font-size:1.7rem}
+#rdlg .x{position:absolute;float:none;top:17px;inset-inline-end:16px;width:38px;height:38px;border-radius:50%;background:#f5efe61f;color:var(--bg)}
+#rdlg form{gap:12px;padding:18px 18px 20px;background:none}
+#rdlg label:first-of-type,#rdlg label:last-of-type{grid-column:1/-1}
+#rdlg label{font-weight:600}
+#rdlg input{height:48px;padding:0 14px;font-size:16px;font-weight:400}
+#rdlg input[type=date],#rdlg input[type=time]{padding:0 10px}
+#rdlg .pre{padding:10px 14px;border-radius:14px;background:var(--bg);font-size:.86rem}
+#rdlg #err:empty{display:none}
+#rdlg form .btn{padding:14px;text-align:center}
+#rdlg form p:last-child{text-align:center;font-size:.82rem;color:var(--soft)}
+@media(max-width:350px){#rdlg label{grid-column:1/-1}}
+/* Pas de « 0 » quand la commande est vide */
+body:has(.links [data-open][data-count=""]) .bar b{display:none}
