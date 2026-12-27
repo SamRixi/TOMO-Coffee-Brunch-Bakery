@@ -20,6 +20,13 @@
 <link rel="icon" href="images/icon.png">
 <link rel="apple-touch-icon" href="images/icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CafeOrCoffeeShop", "name": "TOMO Coffee Brunch & Bakery", "url": "https://tomo-coffee-brunch-bakery.vercel.app/", "image": "https://tomo-coffee-brunch-bakery.vercel.app/images/share.jpg", "telephone": "+213555018356", "address": {"@type": "PostalAddress", "streetAddress": "18 Rue de Savoie", "addressLocality": "Hydra, Alger", "postalCode": "16000", "addressCountry": "DZ"}, "openingHours": ["Sa-Th 08:00-21:00", "Fr 15:00-21:00"], "hasMenu": "https://tomo-coffee-brunch-bakery.vercel.app/menu.html", "sameAs": ["https://www.instagram.com/tomo_coffee_brunch_bakery/", "https://www.tiktok.com/@tomo.coffee.brunch"]}</script>
+<style>
+/* social icons */
+p.socials a[aria-label]{display:grid;place-items:center;width:50px;height:50px;border:0;border-radius:50%;color:#fff;font-size:25px;text-decoration:none;box-shadow:0 0 0 1px #ffffff40,0 6px 14px #0004;transition:transform .2s}
+p.socials a[aria-label]:hover{transform:translateY(-3px)}
+p.socials a[aria-label=Instagram]{background:linear-gradient(45deg,#f58529,#dd2a7b 50%,#8134af 80%,#515bd4)}
+p.socials a[aria-label=TikTok]{background:#000}
+</style>
 </head>
 <body>
 <header class="top"><a class="brand" href="index.html"><img src="images/mark-dark.svg" alt="TOMO"></a>
@@ -32,7 +39,7 @@ html[dir=rtl] #search{padding:14px 48px 14px 20px;background-position:right 18px
 </style>
 <input id="search" type="search" autocomplete="off" placeholder="Qu’est-ce que tu veux commander ?"><div class="tabs" id="tabs"></div><h3 id="ct"></h3><ul id="items"></ul></section>
 </main>
-<footer><img src="images/mark-dark.svg" alt="TOMO"><p>18 Rue de Savoie, Hydra, Alger</p><a class="btn full" href="tel:+213555018356" data-t="call"></a><p class="socials"></p></footer>
+<footer><img class="flogo" src="images/logo-cream.png" alt="TOMO Coffee Brunch Bakery"><p class="socials"></p></footer>
 <nav class="bar">
   <a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span data-t="home"></span></a>
   <a href="menu.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h4"/></svg><span data-t="menu"></span></a>
