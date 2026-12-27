@@ -152,3 +152,14 @@ footer .btn.full,footer .socials a{background:var(--bg);color:var(--ink)}
 @media(max-width:350px){#rdlg label{grid-column:1/-1}}
 /* Pas de « 0 » quand la commande est vide */
 body:has(.links [data-open][data-count=""]) .bar b{display:none}
+
+/* Réservation : tout visible sans barre de défilement */
+html #rdlg{max-height:96dvh;scrollbar-width:none}
+#rdlg::-webkit-scrollbar{display:none}
+#rdlg h2{padding-block:10px;font-size:1.4rem}
+#rdlg .x{top:9px}
+#rdlg form{zoom:.9;gap:8px;padding-block:12px}
+#rdlg .pre{padding-block:6px;line-height:1.4}
+#rdlg form>.btn{position:sticky;bottom:8px;z-index:2}
+@media(max-height:680px){#rdlg form{zoom:.8}}
+@media(max-height:560px){#rdlg form{zoom:.68}}
