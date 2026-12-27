@@ -132,3 +132,6 @@ footer .btn.full,footer .socials a{background:var(--bg);color:var(--ink)}
 #total{margin:0 20px;padding:16px 0;border-top:2px dashed #331e1033;font:600 1.3rem Literata,Georgia,serif}
 #total:empty{display:none}
 #dlg>.btn{flex:none;margin:0 16px calc(16px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);text-align:center}
+
+/* Numéro sans soulignement */
+.find p a{text-decoration:none}
