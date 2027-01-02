@@ -86,7 +86,7 @@ Strawberry pistachio croissant|1700|Croissant au beurre, crème pâtissière, fr
 [["Brunch salé","Savoury brunch","برانش مالح"],`
 Avocado toast|1800|Sourdough bread, cream cheese, avocat, œuf poché
 Burrata Caprese|2000|Roquette, tomates cerises, burrata, pesto
-Burrata sweet|2000|Salade frisée, burrata, pistaches, fraises marinées
+Burrata sweet|2000|Salade frisée, burrata, pistaches, graines de grenade
 Benedict brioche|2200|Brioche perdue, saumon, avocat, œuf poché, sauce hollandaise
 Croissant brunch|1700|Croissant, fromage, jambon, œuf au plat
 Potato fritter|1600|Galette de pomme de terre, roquette, saumon, œuf, feta
@@ -178,7 +178,7 @@ Crêpe apple pie|Apple pie crêpe|كريب فطيرة التفاح|Caramelised a
 Strawberry pistachio croissant||كرواسون بالفراولة والفستق|Butter croissant, pastry cream, strawberries, pistachios|كرواسون بالزبدة، كريمة الحلواني، فراولة، فستق
 Avocado toast||توست الأفوكادو|Sourdough bread, cream cheese, avocado, poached egg|خبز العجين المخمر، جبن كريمي، أفوكادو، بيض مسلوق دون قشرة
 Burrata Caprese||بوراتا كابريزي|Rocket, cherry tomatoes, burrata, pesto|جرجير، طماطم كرزية، بوراتا، بيستو
-Burrata sweet||بوراتا سويت|Frisée salad, burrata, pistachios, marinated strawberries|خس مجعد، بوراتا، فستق، فراولة متبلة
+Burrata sweet||بوراتا سويت|Frisée salad, burrata, pistachios, pomegranate seeds|خس مجعد، بوراتا، فستق، حبوب الرمان
 Benedict brioche||بريوش بينيديكت|French toast brioche, salmon, avocado, poached egg, hollandaise sauce|بريوش محمّص بالبيض، سلمون، أفوكادو، بيض مسلوق دون قشرة، صلصة هولنديز
 Croissant brunch||كرواسون برانش|Croissant, cheese, ham, fried egg|كرواسون، جبن، جامبون، بيض مقلي
 Potato fritter||فطيرة البطاطا|Potato cake, rocket, salmon, egg, feta|قرص بطاطا، جرجير، سلمون، بيض، جبن فيتا
